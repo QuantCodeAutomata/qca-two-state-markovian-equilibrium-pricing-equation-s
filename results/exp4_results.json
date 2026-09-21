@@ -1,0 +1,20 @@
+{
+  "calibration": "D",
+  "theta": 0.25,
+  "psi": 4.999999999999996,
+  "kappa": 0.015127999999999999,
+  "min_c": 0.005128000000000001,
+  "paper_min_c": 0.005128,
+  "sigma_S_min_pct": 4.0000118516297825,
+  "sigma_S_max_pct": 35.62524459783102,
+  "paper_sigma_S_min_pct": 4.0,
+  "paper_sigma_S_max_pct": 35.6,
+  "p_star": 0.48552728570952486,
+  "paper_p_star": 0.486,
+  "r_f_min_pct": 1.1654169641295236,
+  "r_f_max_pct": 6.923199446979518,
+  "paper_r_f_min_pct": 1.17,
+  "paper_r_f_max_pct": 6.92,
+  "p_star_pchip": 0.48553069758766115,
+  "solver_success": false
+}

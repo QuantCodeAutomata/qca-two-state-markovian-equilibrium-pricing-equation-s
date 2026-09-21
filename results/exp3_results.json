@@ -1,0 +1,22 @@
+{
+  "calibration": "A",
+  "theta": 1.0,
+  "affine_a": 7.200000000000001,
+  "affine_b": 1.9999999999999998,
+  "varphi_at_0": 7.200000000000001,
+  "varphi_at_1": 9.200000000000001,
+  "Q_empirical_min": 7.407063395505057,
+  "Q_empirical_max": 8.999672589147474,
+  "Q_theory_min": 7.200000000000001,
+  "Q_theory_max": 9.200000000000001,
+  "Q_longrun_mean": 8.203251705388944,
+  "Q_stationary_mean": 8.200000000000001,
+  "paper_reported_longrun": 8.2,
+  "stationary_p": 0.5,
+  "conditional_means_at_T120": {
+    "0.1": 8.19927801884024,
+    "0.5": 8.198372351287958,
+    "0.9": 8.198275565200396
+  },
+  "boundedness_passed": true
+}
